@@ -1,11 +1,11 @@
 APScheduler==3.11.3
-fastapi==0.165.0
+fastapi==0.165.1
 gunicorn==27.0.1
 lightgbm==4.7.0
 matplotlib==3.11.2
 numpy==2.5.5
 orjson==3.13.0
-pandas==3.1.1
+pandas==3.1.2
 pycoingecko==3.2.0
 PyGithub==2.10.0
 requests==2.34.2
@@ -13,5 +13,5 @@ scikit-learn==1.9.1
 seaborn==0.13.2
 statsmodels==0.15.0
 urllib3==2.8.0
-uvicorn==0.54.0
+uvicorn==0.55.0
 xgboost==3.4.1
