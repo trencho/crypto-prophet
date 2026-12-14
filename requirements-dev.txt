@@ -3,9 +3,9 @@
 # installs requirements.txt alone, so nothing here reaches the production image.
 #
 # security-scan.yml compiles its tree from BOTH files at scan time, so OSV still sees these.
-black==26.10.1
+black==26.12.0
 httpx==0.29.0
 pytest==9.2.0
 pytest-cov==7.1.0
 pytest-randomly==5.1.0
-ruff==0.17.6
+ruff==0.17.7
