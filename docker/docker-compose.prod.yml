@@ -24,7 +24,7 @@ services:
       - 'traefik.http.routers.fastapi.tls.certresolver=letsencrypt'
 
   traefik:
-    image: traefik:v3.8.0
+    image: traefik:v3.8.1
     ports:
       - '80:80'
       - '443:443'
